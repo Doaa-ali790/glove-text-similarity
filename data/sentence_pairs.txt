@@ -1,0 +1,5 @@
+I love this movie	This film is amazing
+This movie is terrible	I hate this film
+I enjoy machine learning	AI is fascinating
+The weather is nice today	I love eating pizza
+He is reading a book	She is playing football
